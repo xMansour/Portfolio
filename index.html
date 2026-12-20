@@ -3,100 +3,173 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mahmoud Mansour, Senior Software Engineer. Java, Kotlin, Spring Boot, distributed systems." />
   <link rel="stylesheet" href="style.css" />
-  <script src="https://kit.fontawesome.com/fb12f3df1e.js" crossorigin="anonymous"></script>
-  <link href="https://fonts.googleapis.com/css?family=Poppins:200i,300,400&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css?family=Raleway:700&display=swap" rel="stylesheet" />
-  <title>Mahmoud Mansour | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <title>Mahmoud Mansour | Senior Software Engineer</title>
 </head>
 
 <body>
-  <div id="mainContainer">
-    <nav id="navBar">
-      <ul>
-        <li><a class="navLinks" href="#welcomeSection">About</a></li>
-        <!--<li><a class="navLinks" href="#skillsSection">Skills</a></li>-->
-        <li><a class="navLinks" href="#workSection">Work</a></li>
-        <li><a class="navLinks" href="#contactSection">Contact</a></li>
-      </ul>
-    </nav>
-    <section id="welcomeSection">
-      <img id="profilePic" src="imgs/profilePic.png" alt="" />
-      <h1>Hey I am Mahmoud</h1>
-      <p>a Software Engineer</p>
-    </section>
-    <!--<section id="skillsSection"></section>-->
-    <section id="workSection">
-      <h2>My latest projects</h2>
-      <hr />
-      <div id="cardsConatiner">
-        <div class="projectCard">
-          <a href="https://github.com/xMansour/TafQeet" target="_blank" rel="noopener noreferrer">
-            <img src="imgs/tafQeet.png" alt="" class="projectPic" />
-            <p class="projectTitle">
-              <span class="code">&lt;</span>
-              TafQeet
-              <span class="code">&#47;&gt;</span>
-            </p>
-          </a>
-        </div>
-        <div class="projectCard">
-          <a href="https://github.com/xMansour/MovieLib" target="_blank" rel="noopener noreferrer">
-            <img src="imgs/MovieLib.png" alt="" class="projectPic" />
-            <p class="projectTitle">
-              <span class="code">&lt;</span>
-              MovieLib
-              <span class="code">&#47;&gt;</span>
-            </p>
-          </a>
-        </div>
-        <div class="projectCard">
-          <a href="https://github.com/xMansour/KidSafe" target="_blank" rel="noopener noreferrer">
-            <img src="imgs/resizedkidSafe.png" alt="" class="projectPic" />
-            <p class="projectTitle">
-              <span class="code">&lt;</span>
-              KidSafe
-              <span class="code">&#47;&gt;</span>
-            </p>
-          </a>
+  <div class="wrap stack">
+    <section class="hero">
+      <div class="box hero-l">
+        <span class="tag">Hello there</span>
+        <h1 class="name">Mahmoud<br />Mansour</h1>
+        <p class="role">Senior Software Engineer <span>· Java · Kotlin</span></p>
+        <p class="sum">Backend engineer building event-driven, high-throughput systems in Java and Kotlin for fintech and healthcare. Cut payment-screening failures from 90% to under 1% and shipped a 99.9% SLO at 5k RPS.</p>
+        <div class="meta">
+          <div><small>Location:</small>Cairo, Egypt</div>
+          <div><small>Email:</small><a href="mailto:MElsayedMansour96@gmail.com">MElsayedMansour96@gmail.com</a></div>
+          <div><small>Open to:</small>Remote roles</div>
         </div>
       </div>
-      <a href="https://github.com/xMansour?tab=repositories" id="btnShowAll" target="_blank">Show all<i
-          class="fas fa-chevron-right"></i></a>
-    </section>
-    <section id="contactSection">
-      <h2>Let's work together...</h2>
-      <p>How do you take your coffee?</p>
-      <ul>
-        <li>
-          <a class="contactLinks" target="_blank" href="https://www.linkedin.com/in/melsayedmansour96/"><i
-              class="fab fa-linkedin"></i>LinkedIn</a>
-        </li>
-        <li>
-          <a class="contactLinks" target="_blank" href="https://github.com/xMansour"><i
-              class="fab fa-github"></i>Github</a>
-        </li>
-        <li>
-          <a class="contactLinks" target="_blank" href="mailto:MElsayedMansour96@gmail.com"><i
-              class="fas fa-envelope"></i>Send a
-            mail</a>
-        </li>
-        <li>
-          <a class="contactLinks" target="_blank" href="tel:+201027293859"><i class="fas fa-phone"></i>Call me</a>
-        </li>
-        <li>
-          <a class="contactLinks" target="_blank" href="https://api.whatsapp.com/send?phone=00201027293859&text=Hello%2C%20Mansour"><i
-              class="fab fa-whatsapp"></i>WhatsApp</a>
-        </li>
-      </ul>
+      <div class="box hero-r"><img src="imgs/profile.jpg" alt="Mahmoud Mansour" width="480" height="480" /></div>
     </section>
 
-    <footer>
-      <p>© Created by Mahmoud Mansour&nbsp;</p>
-    </footer>
+    <div class="box actions">
+      <a class="btn fill" href="cv.pdf" download>Download CV</a>
+      <div class="links">
+        <a class="btn" href="https://github.com/xMansour" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/MElsayedMansour96" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+
+    <section class="box stats">
+      <div><b>−45%</b><span>Storage cost, Firestore → Parquet archiver</span></div>
+      <div><b>99.9%</b><span>SLO at 5k RPS, payment screening</span></div>
+      <div><b>90 → &lt;1%</b><span>Payment-screening failure rate</span></div>
+      <div><b>−80%</b><span>Deployment time with CI/CD</span></div>
+      <div><b>~40</b><span>Repositories delivered, healthcare platform</span></div>
+      <div><b>10×</b><span>Faster technical search with an LLM chatbot</span></div>
+    </section>
+
+    <h2 class="box title" id="experience">Work History</h2>
+
+    <div class="tl">
+      <article class="item">
+        <div class="num">01</div>
+        <div class="box card">
+          <h3>Senior Software Engineer</h3>
+          <div class="sub"><span>Rased</span><span>05/2026 – Present · Riyadh (Remote)</span></div>
+          <ul>
+            <li><b>Cut storage costs by ~45%</b> with a telemetry archiver moving aged Firestore event logs to GCS as verified, lossless Parquet: resumable, throttled, zero data loss.</li>
+            <li>Built a <b>sanctions &amp; PEP screening service</b> (Spring Boot, OpenSanctions/yente) and applied its rules to transactions and client onboarding for SAMA (Saudi Central Bank), Emkan Finance, and VRTX.</li>
+            <li>Secured the web SDK pipeline (.NET) with <b>payload encryption and replay protection</b>; delivered SAMA session search, device fingerprints, and Arabic/English form input.</li>
+            <li>Created the shared <b>Rased.Contracts NuGet package</b>; added centralized structured logging, weighted risk scoring, CI test suites, and CVE fixes across services.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="num">02</div>
+        <div class="box card">
+          <h3>Senior Software Engineer <span style="color:var(--dim);font-size:16px">(Freelance)</span></h3>
+          <div class="sub"><span>Patient21</span><span>06/2026 – 10/2026 · Berlin (Remote)</span></div>
+          <ul>
+            <li>Delivered features across <b>~40 repositories</b> of a healthcare platform (Kotlin, Spring Boot, Java 25, RabbitMQ, PostgreSQL, AWS S3): multi-location support, consent history with audit trails, clinic feature flags, and an S3-backed X-ray storage API.</li>
+            <li>Modernized services from Java 21 to 25 and helped migrate Spring Boot 3 → 4 with OpenRewrite; improved upload throughput by increasing concurrency.</li>
+            <li>Strengthened event-driven data sync with RabbitMQ queues and dead-letter queues; built a self-contained installer for a legacy integration component.</li>
+            <li>Improved patient data privacy with anonymization, consent management, safer error handling, and orphaned-data alerting; enforced architecture boundaries with ArchUnit and DDD.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="num">03</div>
+        <div class="box card">
+          <h3>Senior Software Engineer</h3>
+          <div class="sub"><span>Mozn</span><span>05/2025 – 04/2026 · Riyadh (Remote)</span></div>
+          <ul>
+            <li><b>Reduced payment-screening failure rate from 90% to &lt;1%</b> and <b>response time by 70%</b> by scaling services horizontally and vertically and designing reactive transaction processing with Spring Reactor.</li>
+            <li>Architected and shipped event-driven payment-screening microservices sustaining a <b>99.9% SLO at 5k RPS</b>, validated with JMeter and Locust.</li>
+            <li>Implemented asynchronous pipelines with Apache Kafka and Protobuf; built a custom SWIFT parser (Prowide) standardizing ISO 15022 (MT) and ISO 20022 (MX) messages.</li>
+            <li>Set up CI/CD with GitHub Actions, Docker, Kubernetes, and AWS ECR, <b>cutting deployment time by 80%</b>.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="num">04</div>
+        <div class="box card">
+          <h3>Senior Software Engineer</h3>
+          <div class="sub"><span>SAMI Advanced Electronics</span><span>05/2024 – 04/2025 · Riyadh (Remote)</span></div>
+          <ul>
+            <li>Stabilized a Centralized Management System by integrating SFTP, Pilinux, and High Availability modules.</li>
+            <li>Built RESTful APIs for property-compensation workflows (SPGA), integrating Ministry of Justice APIs and LDAP authentication.</li>
+            <li>Integrated Alinma Bank payments and Yamamah SMS; built ClickPay-backed reservation and payment APIs for SPSR Riyadh Parking.</li>
+            <li>Architected APIs for Mawkfi Smart Parking, controlling CAME Parkare gates via FPGA over serial and USB in real time.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="num">05</div>
+        <div class="box card">
+          <h3>Software Engineer</h3>
+          <div class="sub"><span>Schneider Electric</span><span>04/2022 – 04/2024 · Cairo</span></div>
+          <ul>
+            <li>Developed the GEM AI chatbot with LLMs and vector databases, making technical document search <b>up to 10× faster</b>.</li>
+            <li>Led backend migration of TfL's data-center management system from Vertiv Aperture to Schneider Electric IT Advisor with high data integrity and minimal downtime.</li>
+            <li>Integrated IT Expert with UPenn's xMatters incident management to automate alerting and response workflows.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="item">
+        <div class="num">06</div>
+        <div class="box card">
+          <h3>Software Engineer</h3>
+          <div class="sub"><span>General Authority for Roads</span><span>06/2020 – 04/2022 · Cairo</span></div>
+          <ul>
+            <li>Built the Authority's internal web platform with Java, Spring Boot, PostgreSQL, and TypeScript, secured with Firebase authentication.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <h2 class="box title">Skills</h2>
+    <section class="skills">
+      <div class="box"><h4>Languages &amp; frameworks</h4>
+        <span class="chip">Java 8–25</span><span class="chip">Kotlin</span><span class="chip">C# / .NET 8–9</span><span class="chip">Spring Boot 3–4</span><span class="chip">Spring MVC / Data / Security</span><span class="chip">Reactor</span><span class="chip">JavaScript</span></div>
+      <div class="box"><h4>Architecture</h4>
+        <span class="chip">Event-driven microservices</span><span class="chip">DDD</span><span class="chip">Reactive programming</span><span class="chip">ArchUnit</span><span class="chip">Kafka</span><span class="chip">RabbitMQ</span><span class="chip">DLQs</span><span class="chip">Protobuf</span></div>
+      <div class="box"><h4>Cloud &amp; DevOps</h4>
+        <span class="chip">AWS (S3, ECR, EC2)</span><span class="chip">GCP (GCS, Firestore)</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">GitHub Actions</span><span class="chip">CircleCI</span><span class="chip">OpenRewrite</span><span class="chip">Testcontainers</span><span class="chip">JMeter</span><span class="chip">Locust</span><span class="chip">k6</span><span class="chip">OpenTelemetry</span><span class="chip">Prometheus</span><span class="chip">Grafana</span></div>
+      <div class="box"><h4>Data</h4>
+        <span class="chip">PostgreSQL</span><span class="chip">MongoDB / Firestore</span><span class="chip">Redis</span><span class="chip">Elasticsearch / OpenSearch</span><span class="chip">Parquet</span><span class="chip">Hibernate / JPA</span><span class="chip">R2DBC</span><span class="chip">Liquibase</span><span class="chip">Flyway</span></div>
+    </section>
+
+    <section class="box">
+      <h2 style="font-size:13px;color:var(--dim);font-weight:500;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px">Education</h2>
+      <p><span style="color:var(--white);font-weight:500">B.Sc. in Computer Engineering</span> · Menoufia University, Egypt</p>
+    </section>
+
+    <section class="box" id="contact">
+      <h2 class="name" style="font-size:clamp(40px,6vw,64px);margin:0">Let's talk</h2>
+      <div class="contact">
+        <a class="btn fill" href="mailto:MElsayedMansour96@gmail.com">Email me</a>
+        <a class="btn" href="cv.pdf" download>Download CV</a>
+        <a class="btn" href="https://www.linkedin.com/in/MElsayedMansour96" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn" href="https://github.com/xMansour" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </section>
+
+    <footer>© Mahmoud Mansour</footer>
   </div>
+
+  <script>
+    (function () {
+      var items = document.querySelectorAll(".item");
+      if (!("IntersectionObserver" in window)) { items.forEach(function (i) { i.classList.add("on"); }); return; }
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -25% 0px" });
+      items.forEach(function (i) { io.observe(i); });
+    })();
+  </script>
 </body>
 
 </html>
